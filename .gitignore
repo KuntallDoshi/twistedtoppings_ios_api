@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+!.env.example
+logs/
+*.log
+tmp/
+hdfc_audit/
+uploads/
+src.zip

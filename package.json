@@ -1,0 +1,37 @@
+{
+  "name": "twisted_toppings_api",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@googlemaps/google-maps-services-js": "^3.4.2",
+    "@onesignal/node-onesignal": "^5.13.1",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.2",
+    "expresscheckout-nodejs": "^1.0.0",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.9.1",
+    "mssql": "^12.7.0",
+    "multer": "^2.2.0",
+    "node-cache": "^5.1.2",
+    "nodemailer": "^9.0.6",
+    "pdfkit": "^0.19.1",
+    "qrcode": "^1.5.4",
+    "redis": "^6.2.0",
+    "uuid": "^14.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
